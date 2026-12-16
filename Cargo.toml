@@ -1,0 +1,13 @@
+[package]
+name = "hashid"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+authors = ["Bindles"]
+description = "Hashids for Rust: reversible, obfuscated ids from integers with salt, minimum length and custom alphabet."
+repository = "https://github.com/Bindles/hashid"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/hashid"
+readme = "README.md"
+keywords = ["rustports", "rust", "rails"]
+categories = ["development-tools"]
